@@ -436,7 +436,7 @@ Every page uses `react-helmet-async` to set:
 ```
 User-agent: *
 Allow: /
-Sitemap: https://lock-smith-cms.lovable.app/sitemap.xml
+Sitemap: https://xcellocksmith.com/sitemap.xml
 ```
 
 ---

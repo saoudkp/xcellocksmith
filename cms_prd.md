@@ -53,7 +53,7 @@ The static React SPA is **feature-complete** with the following already implemen
 | **Breadcrumb Navigation** | ✅ Done | Reusable `<Breadcrumb>` component with BreadcrumbList JSON-LD schema on all landing pages |
 | **SEO Internal Linking** | ✅ Done | Footer links to all 3 category pages, popular services, and 8 city pages with "View all" link |
 | **Structured Data (JSON-LD)** | ✅ Done | LocalBusiness, FAQPage, Organization/Employee, BreadcrumbList schemas |
-| **robots.txt** | ✅ Done | Crawl directives + sitemap reference at `https://lock-smith-cms.lovable.app/sitemap.xml` |
+| **robots.txt** | ✅ Done | Crawl directives + sitemap reference at `https://xcellocksmith.com/sitemap.xml` |
 | **Quote Tool** | ✅ Done | 4-step form with honeypot — ready for `POST /api/quote-requests` |
 | **Review Submission** | ✅ Done | Add review form — ready for `POST /api/reviews` |
 | **Vehicle Verifier** | ✅ Done | Make/model selector with supported services — data from `vehicles.ts` |

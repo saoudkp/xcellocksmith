@@ -1,0 +1,19 @@
+{
+  "name": "Xcel Locksmith",
+  "short_name": "Xcel Locksmith",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "48x48",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "/xcel-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#1a1a2e",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}
