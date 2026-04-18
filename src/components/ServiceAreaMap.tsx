@@ -22,7 +22,13 @@ const ServiceAreaMap = () => {
       const L = (await import("leaflet")).default;
 
       // If the effect was cleaned up while we were awaiting the import, bail out
-      if (cancelled || mapInstance.current) return;
+      if (cancelled || !mapRef.current) return;
+
+      // Destroy existing map if it exists (handles re-renders)
+      if (mapInstance.current) {
+        mapInstance.current.remove();
+        mapInstance.current = null;
+      }
 
       delete (L.Icon.Default.prototype as any)._getIconUrl;
 

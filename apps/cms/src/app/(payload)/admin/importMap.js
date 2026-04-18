@@ -29,7 +29,7 @@ import { default as default_50f3c0d19f525071df50c2c689708e8c } from '../../../co
 import { default as default_122f1dbcb83952e482be37207b6fce14 } from '../../../components/WysiwygField'
 import { default as default_6ad20a508e3120315eb15b56aaabde8c } from '../../../components/ColorPickerField'
 import { default as default_b16b65952e3b89160ee901c51cda0117 } from '../../../components/SectionRowLabel'
-import { default as default_27e8a4bd1070dfc149e5f54a30079e53 } from '../../../components/WhatsAppSetupGuide'
+import { default as default_12b3ecacfdf6d4ea2cc735fc0a474e1b } from '../../../components/WhatsAppConnectionPanel'
 import { default as default_9d4b069771b612cc6be355dc53862309 } from '../../../components/HeaderHelp'
 import { default as default_e30df20e416e78fe7950694ff579c893 } from '../../../components/AdminIcon'
 import { default as default_48bd4f5ed20a278ca9298ebbc521db88 } from '../../../components/AdminLogo'
@@ -37,6 +37,7 @@ import { default as default_20271bca709154131a30433cd1a9ef01 } from '../../../co
 import { default as default_32f220f8977b6db449a172af43c24f72 } from '../../../components/DashboardStats'
 import { default as default_8d4ceaf1b69340384f13a4323bb72cf8 } from '../../../components/LeadPipeline'
 import { default as default_45c8987b81d64bb278d5cc9e04012fab } from '../../../components/DashboardNav'
+import { default as default_23a390413d05062ec96e548763f97257 } from '../../../components/LoginInfoPanel'
 import { default as default_70095f1074106214b4843d65bc5333b9 } from '../../../components/NavLogo'
 import { S3ClientUploadHandler as S3ClientUploadHandler_f97aa6c64367fa259c5bc0567239ef24 } from '@payloadcms/storage-s3/client'
 import { CollectionCards as CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1 } from '@payloadcms/next/rsc'
@@ -73,7 +74,7 @@ export const importMap = {
   "/components/WysiwygField#default": default_122f1dbcb83952e482be37207b6fce14,
   "/components/ColorPickerField#default": default_6ad20a508e3120315eb15b56aaabde8c,
   "/components/SectionRowLabel#default": default_b16b65952e3b89160ee901c51cda0117,
-  "/components/WhatsAppSetupGuide#default": default_27e8a4bd1070dfc149e5f54a30079e53,
+  "/components/WhatsAppConnectionPanel#default": default_12b3ecacfdf6d4ea2cc735fc0a474e1b,
   "/components/HeaderHelp#default": default_9d4b069771b612cc6be355dc53862309,
   "/components/AdminIcon#default": default_e30df20e416e78fe7950694ff579c893,
   "/components/AdminLogo#default": default_48bd4f5ed20a278ca9298ebbc521db88,
@@ -81,6 +82,7 @@ export const importMap = {
   "/components/DashboardStats#default": default_32f220f8977b6db449a172af43c24f72,
   "/components/LeadPipeline#default": default_8d4ceaf1b69340384f13a4323bb72cf8,
   "/components/DashboardNav#default": default_45c8987b81d64bb278d5cc9e04012fab,
+  "/components/LoginInfoPanel#default": default_23a390413d05062ec96e548763f97257,
   "/components/NavLogo#default": default_70095f1074106214b4843d65bc5333b9,
   "@payloadcms/storage-s3/client#S3ClientUploadHandler": S3ClientUploadHandler_f97aa6c64367fa259c5bc0567239ef24,
   "@payloadcms/next/rsc#CollectionCards": CollectionCards_f9c02e79a4aed9a3924487c0cd4cafb1

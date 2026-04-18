@@ -1677,21 +1677,25 @@ export interface WhatsappSetting {
    */
   enabled?: boolean | null;
   /**
-   * Base URL of your WAHA Docker container, e.g. http://localhost:3002
+   * Base URL of your WAHA Docker container
    */
   wahaUrl?: string | null;
   /**
-   * WAHA session name — leave as "default" unless you created a custom one.
+   * Leave as "default".
    */
   wahaSession?: string | null;
   /**
-   * Only required if you secured WAHA with an API key.
+   * WAHA API key for authentication.
    */
   wahaApiKey?: string | null;
   /**
-   * International format, digits only — no +, spaces or dashes. e.g. 12165551234
+   * International format, digits only. e.g. 12165551234
    */
   businessPhone?: string | null;
+  /**
+   * Use "Load Groups" in the connection panel above to find the ID.
+   */
+  groupId?: string | null;
   updatedAt?: string | null;
   createdAt?: string | null;
 }
@@ -1986,6 +1990,7 @@ export interface WhatsappSettingsSelect<T extends boolean = true> {
   wahaSession?: T;
   wahaApiKey?: T;
   businessPhone?: T;
+  groupId?: T;
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;

@@ -29,6 +29,7 @@ const dirname = path.dirname(filename)
 
 export default buildConfig({
   admin: {
+    suppressHydrationWarning: true,
     importMap: {
       baseDir: path.resolve(dirname),
     },
@@ -59,6 +60,7 @@ export default buildConfig({
         '/components/DashboardNav',
       ],
       afterDashboard: ['/components/DashboardFooter'],
+      beforeLogin: ['/components/LoginInfoPanel'],
     },
   },
   editor: lexicalEditor(),
